@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:45:37.381070Z",
+ "generated_at": "2026-11-30T12:05:44.702118Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -457,7 +457,7 @@
      "hotlist_supply_low"
     ],
     "i_band": "neutral",
-    "judged_at": "2026-11-30T19:45+08:00",
+    "judged_at": "2026-11-30T20:05+08:00",
     "macro_a": 0.0,
     "macro_v": 0.0
    },
@@ -610,10 +610,10 @@
      "city": "Minneapolis",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 5.7,
+     "pui_c": 36,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "SanDiego",
@@ -646,10 +646,10 @@
      "city": "StLouis",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 6.7,
+     "pui_c": 40,
+     "run_n": 1,
+     "state": "SUNNY"
     },
     {
      "city": "Orlando",
@@ -673,10 +673,10 @@
      "city": "SanAntonio",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 5.0,
+     "pui_c": 28,
+     "run_n": 4,
+     "state": "SUNNY"
     },
     {
      "city": "Portland",
@@ -700,10 +700,10 @@
      "city": "Austin",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 4.3,
+     "pui_c": 30,
+     "run_n": 10,
+     "state": "SUNNY"
     },
     {
      "city": "LasVegas",
@@ -727,10 +727,10 @@
      "city": "KansasCity",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 5.4,
+     "pui_c": 39,
+     "run_n": 1,
+     "state": "MIXED"
     },
     {
      "city": "Columbus",
@@ -843,15 +843,15 @@
     "degraded_legs": [
      "hotlist_absent"
     ],
-    "i_band": "positive",
+    "i_band": "neutral",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 3.3697,
+     "engine_value": 2.9677,
      "level": "light",
      "scale": "T1-20261009",
-     "value": 3.5
+     "value": 2.8
     },
-    "judged_at": "2026-11-30T06:45-05:00",
+    "judged_at": "2026-11-30T07:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
