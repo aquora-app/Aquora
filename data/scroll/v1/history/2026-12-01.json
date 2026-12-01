@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:05:41.247250Z",
+ "generated_at": "2026-12-01T19:05:47.227973Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -430,7 +430,6 @@
     }
    },
    "degraded_legs": [
-    "hotlist_supply_low",
     "c_S"
    ],
    "event_mode": {
@@ -442,7 +441,7 @@
     "since": null,
     "tier": null,
     "ttl_hours": null,
-    "valence_sign": 0
+    "valence_sign": null
    },
    "events": [],
    "holdover": true,
@@ -464,20 +463,25 @@
      "c_S"
     ],
     "i_band": "neutral",
-    "judged_at": "2026-12-02T02:05+08:00",
-    "macro_a": 0.0,
-    "macro_v": 0.0
+    "judged_at": "2026-12-02T03:05+08:00",
+    "macro_a": null,
+    "macro_v": null
    },
    "lonely_sensitive_dates": [],
-   "macro_a": 0.0,
-   "macro_a_72h": 0.0,
+   "macro_a": null,
+   "macro_a_72h": null,
    "macro_quiet": null,
-   "macro_v": 0.0,
-   "macro_v_72h": 0.0,
-   "macro_v_median_90d": 0.0,
-   "mourning_calendar": [],
+   "macro_v": null,
+   "macro_v_72h": null,
+   "macro_v_median_90d": null,
+   "mourning_calendar": [
+    "2026-12-13"
+   ],
    "pui": 41.1645,
    "r_band": "normal",
+   "standing_legs": [
+    "hotlist_supply_low"
+   ],
    "sub": {
     "anx": 0.4109,
     "bore": 0.2835,
@@ -853,12 +857,12 @@
     "i_band": "neutral",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 3.6475,
+     "engine_value": 3.6339,
      "level": "light",
      "scale": "T1-20261009",
      "value": 3.9
     },
-    "judged_at": "2026-12-01T13:05-05:00",
+    "judged_at": "2026-12-01T14:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -872,6 +876,7 @@
    "mourning_calendar": [],
    "pui": 42.4425,
    "r_band": "normal",
+   "standing_legs": [],
    "sub": {
     "anx": 0.0571,
     "bore": 0.3445,
