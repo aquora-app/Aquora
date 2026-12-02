@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:06:42.422138Z",
+ "generated_at": "2026-12-02T12:05:39.009132Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -458,7 +458,7 @@
      "c_S"
     ],
     "i_band": "neutral",
-    "judged_at": "2026-12-02T19:06+08:00",
+    "judged_at": "2026-12-02T20:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -616,10 +616,10 @@
      "city": "Minneapolis",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 4.1,
+     "pui_c": 42,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "SanDiego",
@@ -652,10 +652,10 @@
      "city": "StLouis",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 5.7,
+     "pui_c": 40,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Orlando",
@@ -679,10 +679,10 @@
      "city": "SanAntonio",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 4.1,
+     "pui_c": 27,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Portland",
@@ -706,10 +706,10 @@
      "city": "Austin",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 4.2,
+     "pui_c": 27,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "LasVegas",
@@ -733,10 +733,10 @@
      "city": "KansasCity",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 5.9,
+     "pui_c": 34,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Columbus",
@@ -852,12 +852,12 @@
     "i_band": "positive",
     "i_positive_sub": "serene",
     "intensity": {
-     "engine_value": 3.6784,
+     "engine_value": 3.9321,
      "level": "mid",
      "scale": "T1-20261009",
-     "value": 4.0
+     "value": 4.3
     },
-    "judged_at": "2026-12-02T06:06-05:00",
+    "judged_at": "2026-12-02T07:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
