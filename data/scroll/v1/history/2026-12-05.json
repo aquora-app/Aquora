@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:05:39.768987Z",
+ "generated_at": "2026-12-05T01:55:43.163116Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -461,7 +461,7 @@
      "c_S"
     ],
     "i_band": "neutral",
-    "judged_at": "2026-12-05T09:05+08:00",
+    "judged_at": "2026-12-05T09:55+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -861,7 +861,7 @@
      "scale": "T1-20261009",
      "value": 2.2
     },
-    "judged_at": "2026-12-04T20:05-05:00",
+    "judged_at": "2026-12-04T20:55-05:00",
     "macro_a": null,
     "macro_v": null
    },
