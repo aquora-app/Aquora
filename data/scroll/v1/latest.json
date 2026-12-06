@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:05:44.797075Z",
+ "generated_at": "2026-12-06T01:05:44.129521Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -460,7 +460,7 @@
      "hotlist_supply_low"
     ],
     "i_band": "neg_high",
-    "judged_at": "2026-12-06T08:05+08:00",
+    "judged_at": "2026-12-06T09:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -855,12 +855,12 @@
     "i_band": "neutral",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 1.4247,
+     "engine_value": 1.3506,
      "level": "calm",
      "scale": "T1-20261009",
-     "value": 0.5
+     "value": 0.4
     },
-    "judged_at": "2026-12-05T19:05-05:00",
+    "judged_at": "2026-12-05T20:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
