@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:05:43.265808Z",
+ "generated_at": "2026-12-15T14:05:49.563125Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -458,7 +458,7 @@
      "c_S"
     ],
     "i_band": "neg_low",
-    "judged_at": "2026-12-15T21:05+08:00",
+    "judged_at": "2026-12-15T22:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -587,10 +587,10 @@
      "city": "SanFrancisco",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 3.5,
+     "pui_c": 56,
+     "run_n": 1,
+     "state": "MIXED"
     },
     {
      "city": "Detroit",
@@ -605,10 +605,10 @@
      "city": "Seattle",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 4.6,
+     "pui_c": 52,
+     "run_n": 1,
+     "state": "SUNNY"
     },
     {
      "city": "Minneapolis",
@@ -623,10 +623,10 @@
      "city": "SanDiego",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 4.8,
+     "pui_c": 46,
+     "run_n": 3,
+     "state": "SUNNY"
     },
     {
      "city": "Tampa",
@@ -686,10 +686,10 @@
      "city": "Portland",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 2.9,
+     "pui_c": 50,
+     "run_n": 1,
+     "state": "MIXED"
     },
     {
      "city": "Pittsburgh",
@@ -713,10 +713,10 @@
      "city": "LasVegas",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 2.7,
+     "pui_c": 49,
+     "run_n": 11,
+     "state": "SUNNY"
     },
     {
      "city": "Cincinnati",
@@ -850,12 +850,12 @@
     "i_band": "neutral",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 2.6126,
+     "engine_value": 2.6264,
      "level": "light",
      "scale": "T1-20261009",
-     "value": 2.2
+     "value": 2.3
     },
-    "judged_at": "2026-12-15T08:05-05:00",
+    "judged_at": "2026-12-15T09:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
