@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:05:57.725406Z",
+ "generated_at": "2026-12-19T13:05:44.631116Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -458,7 +458,7 @@
      "c_S"
     ],
     "i_band": "neutral",
-    "judged_at": "2026-12-19T20:05+08:00",
+    "judged_at": "2026-12-19T21:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -569,10 +569,10 @@
      "city": "Phoenix",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 3.5,
+     "pui_c": 43,
+     "run_n": 15,
+     "state": "SUNNY"
     },
     {
      "city": "Boston",
@@ -641,10 +641,10 @@
      "city": "Denver",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 3.2,
+     "pui_c": 48,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "StLouis",
@@ -749,10 +749,10 @@
      "city": "SaltLakeCity",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 4.2,
+     "pui_c": 51,
+     "run_n": 4,
+     "state": "SUNNY"
     }
    ],
    "cohorts": {
@@ -850,12 +850,12 @@
     "i_band": "neutral",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 3.7098,
-     "level": "mid",
+     "engine_value": 3.4826,
+     "level": "light",
      "scale": "T1-20261009",
-     "value": 4.0
+     "value": 3.7
     },
-    "judged_at": "2026-12-19T07:05-05:00",
+    "judged_at": "2026-12-19T08:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
