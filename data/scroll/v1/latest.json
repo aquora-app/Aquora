@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:06:03.275514Z",
+ "generated_at": "2026-12-22T00:06:00.238037Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -413,7 +413,7 @@
      "stale_since": "2026-12-21T10:02+08:00"
     },
     "i_live": {
-     "q": "fresh"
+     "q": "degraded"
     },
     "macro": {
      "q": "degraded"
@@ -456,11 +456,12 @@
    "judged_at_local": "2026-12-21T10:02+08:00",
    "live": {
     "degraded_legs": [
+     "tone",
      "hotlist_supply_low",
      "c_S"
     ],
     "i_band": "neg_low",
-    "judged_at": "2026-12-22T07:06+08:00",
+    "judged_at": "2026-12-22T08:06+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -847,17 +848,18 @@
    "judged_at_local": "2026-12-21T06:03-05:00",
    "live": {
     "degraded_legs": [
-     "hotlist_absent"
+     "hotlist_absent",
+     "c_S"
     ],
     "i_band": "neutral",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 3.4121,
+     "engine_value": 3.6298,
      "level": "light",
      "scale": "T1-20261009",
-     "value": 3.5
+     "value": 3.9
     },
-    "judged_at": "2026-12-21T18:06-05:00",
+    "judged_at": "2026-12-21T19:06-05:00",
     "macro_a": null,
     "macro_v": null
    },
