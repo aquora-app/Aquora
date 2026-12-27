@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T17:05:45.611128Z",
+ "generated_at": "2026-12-27T18:05:47.502558Z",
  "markets": {
   "cn": {
    "city_weather": [
     {
      "city": "beijing",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.9,
@@ -14,6 +15,7 @@
     },
     {
      "city": "shanghai",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.5,
@@ -23,6 +25,7 @@
     },
     {
      "city": "guangzhou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.2,
@@ -32,6 +35,7 @@
     },
     {
      "city": "shenzhen",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.9,
@@ -41,6 +45,7 @@
     },
     {
      "city": "chengdu",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.9,
@@ -50,6 +55,7 @@
     },
     {
      "city": "tianjin",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.6,
@@ -59,6 +65,7 @@
     },
     {
      "city": "chongqing",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.6,
@@ -68,6 +75,7 @@
     },
     {
      "city": "shijiazhuang",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.2,
@@ -77,6 +85,7 @@
     },
     {
      "city": "taiyuan",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.2,
@@ -86,6 +95,7 @@
     },
     {
      "city": "huhehaote",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.9,
@@ -95,6 +105,7 @@
     },
     {
      "city": "shenyang",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.8,
@@ -104,6 +115,7 @@
     },
     {
      "city": "dalian",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.8,
@@ -113,6 +125,7 @@
     },
     {
      "city": "changchun",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.9,
@@ -122,6 +135,7 @@
     },
     {
      "city": "haerbin",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.9,
@@ -131,6 +145,7 @@
     },
     {
      "city": "nanjing",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.7,
@@ -140,6 +155,7 @@
     },
     {
      "city": "xuzhou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.9,
@@ -149,6 +165,7 @@
     },
     {
      "city": "hangzhou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.9,
@@ -158,6 +175,7 @@
     },
     {
      "city": "ningbo",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.9,
@@ -167,6 +185,7 @@
     },
     {
      "city": "wenzhou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.6,
@@ -176,6 +195,7 @@
     },
     {
      "city": "hefei",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.9,
@@ -185,6 +205,7 @@
     },
     {
      "city": "fuzhou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.5,
@@ -194,6 +215,7 @@
     },
     {
      "city": "xiamen",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.5,
@@ -203,6 +225,7 @@
     },
     {
      "city": "nanchang",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.5,
@@ -212,6 +235,7 @@
     },
     {
      "city": "jinan",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.2,
@@ -221,6 +245,7 @@
     },
     {
      "city": "qingdao",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.2,
@@ -230,6 +255,7 @@
     },
     {
      "city": "linyi",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.3,
@@ -239,6 +265,7 @@
     },
     {
      "city": "zhengzhou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.6,
@@ -248,6 +275,7 @@
     },
     {
      "city": "wuhan",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.9,
@@ -257,6 +285,7 @@
     },
     {
      "city": "changsha",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.5,
@@ -266,6 +295,7 @@
     },
     {
      "city": "shantou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.2,
@@ -275,6 +305,7 @@
     },
     {
      "city": "nanning",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.1,
@@ -284,6 +315,7 @@
     },
     {
      "city": "haikou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 8.1,
@@ -293,6 +325,7 @@
     },
     {
      "city": "guiyang",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.6,
@@ -302,6 +335,7 @@
     },
     {
      "city": "kunming",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.5,
@@ -311,6 +345,7 @@
     },
     {
      "city": "lasa",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.7,
@@ -320,6 +355,7 @@
     },
     {
      "city": "xian",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.2,
@@ -329,6 +365,7 @@
     },
     {
      "city": "lanzhou",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.0,
@@ -338,6 +375,7 @@
     },
     {
      "city": "xining",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.2,
@@ -347,6 +385,7 @@
     },
     {
      "city": "yinchuan",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.3,
@@ -356,6 +395,7 @@
     },
     {
      "city": "wulumuqi",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 7.0,
@@ -463,7 +503,7 @@
      "c_S"
     ],
     "i_band": "neg_low",
-    "judged_at": "2026-12-28T01:05+08:00",
+    "judged_at": "2026-12-28T02:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -491,6 +531,7 @@
    "city_weather": [
     {
      "city": "NYC",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.5,
@@ -500,6 +541,7 @@
     },
     {
      "city": "LA",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 5.4,
@@ -509,6 +551,7 @@
     },
     {
      "city": "Chicago",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 4.3,
@@ -518,6 +561,7 @@
     },
     {
      "city": "DFW",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.5,
@@ -527,6 +571,7 @@
     },
     {
      "city": "Houston",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.4,
@@ -536,6 +581,7 @@
     },
     {
      "city": "Atlanta",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.6,
@@ -545,6 +591,7 @@
     },
     {
      "city": "WashingtonDC",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.5,
@@ -554,6 +601,7 @@
     },
     {
      "city": "Philadelphia",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.5,
@@ -563,6 +611,7 @@
     },
     {
      "city": "Miami",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 5.2,
@@ -572,6 +621,7 @@
     },
     {
      "city": "Phoenix",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 5.3,
@@ -581,6 +631,7 @@
     },
     {
      "city": "Boston",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 4.9,
@@ -590,6 +641,7 @@
     },
     {
      "city": "SanFrancisco",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 4.8,
@@ -599,6 +651,7 @@
     },
     {
      "city": "Detroit",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 4.8,
@@ -608,6 +661,7 @@
     },
     {
      "city": "Seattle",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 4.6,
@@ -617,6 +671,7 @@
     },
     {
      "city": "Minneapolis",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.4,
@@ -626,6 +681,7 @@
     },
     {
      "city": "SanDiego",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.0,
@@ -635,15 +691,18 @@
     },
     {
      "city": "Tampa",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 5.4,
+     "maybe": "rain",
      "pui_c": 52,
      "run_n": 2,
      "state": "MIXED"
     },
     {
      "city": "Denver",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.5,
@@ -653,6 +712,7 @@
     },
     {
      "city": "StLouis",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.5,
@@ -662,6 +722,7 @@
     },
     {
      "city": "Orlando",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 4.6,
@@ -671,6 +732,7 @@
     },
     {
      "city": "Charlotte",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.6,
@@ -680,6 +742,7 @@
     },
     {
      "city": "SanAntonio",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.5,
@@ -689,6 +752,7 @@
     },
     {
      "city": "Portland",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 4.9,
@@ -698,6 +762,7 @@
     },
     {
      "city": "Pittsburgh",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 4.9,
@@ -707,6 +772,7 @@
     },
     {
      "city": "Austin",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.4,
@@ -716,6 +782,7 @@
     },
     {
      "city": "LasVegas",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.4,
@@ -725,15 +792,18 @@
     },
     {
      "city": "Cincinnati",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.4,
+     "maybe": "rain",
      "pui_c": 54,
      "run_n": 1,
      "state": "CLOUDY"
     },
     {
      "city": "KansasCity",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 5.5,
@@ -743,6 +813,7 @@
     },
     {
      "city": "Columbus",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 5.5,
@@ -752,6 +823,7 @@
     },
     {
      "city": "SaltLakeCity",
+     "day": "2026-12-27",
      "extreme": false,
      "kind": "",
      "l_env": 6.3,
@@ -869,12 +941,12 @@
     "i_band": "neg_high",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 8.8656,
+     "engine_value": 9.2454,
      "level": "severe",
      "scale": "T1-20261009",
-     "value": 9.5
+     "value": 9.9
     },
-    "judged_at": "2026-12-27T12:05-05:00",
+    "judged_at": "2026-12-27T13:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -897,7 +969,7 @@
    "u_type": null
   }
  },
- "params_hash": "f7afd5a94f351d0f6d48fd2ef01c145cfb42926faa1539d4ff263f03826a46d8",
+ "params_hash": "b9b2b53c00a96d8e0d9a116d0082f377b4eea0782437ead05ce3cda3362dcf13",
  "schema_version": "1.0",
  "vintage": "backtest-y1-batch5-clean-20260726"
 }
