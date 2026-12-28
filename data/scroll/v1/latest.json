@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:44:22.134803Z",
+ "generated_at": "2026-12-28T12:05:53.451305Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -496,7 +496,7 @@
      "c_S"
     ],
     "i_band": "neg_low",
-    "judged_at": "2026-12-28T19:44+08:00",
+    "judged_at": "2026-12-28T20:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -669,10 +669,10 @@
      "day": "2026-12-28",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 6.8,
+     "pui_c": 36,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "SanDiego",
@@ -709,10 +709,10 @@
      "day": "2026-12-28",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 7.6,
+     "pui_c": 42,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Orlando",
@@ -739,10 +739,10 @@
      "day": "2026-12-28",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 6.1,
+     "pui_c": 38,
+     "run_n": 2,
+     "state": "SUNNY"
     },
     {
      "city": "Portland",
@@ -769,10 +769,10 @@
      "day": "2026-12-28",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 6.0,
+     "pui_c": 41,
+     "run_n": 6,
+     "state": "SUNNY"
     },
     {
      "city": "LasVegas",
@@ -799,10 +799,10 @@
      "day": "2026-12-28",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 6.9,
+     "pui_c": 42,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Columbus",
@@ -927,7 +927,7 @@
      "scale": "T1-20261009",
      "value": 7.1
     },
-    "judged_at": "2026-12-28T06:44-05:00",
+    "judged_at": "2026-12-28T07:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
