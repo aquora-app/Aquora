@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:05:53.451305Z",
+ "generated_at": "2026-12-28T13:05:55.882067Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -496,7 +496,7 @@
      "c_S"
     ],
     "i_band": "neg_low",
-    "judged_at": "2026-12-28T20:05+08:00",
+    "judged_at": "2026-12-28T21:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -619,10 +619,10 @@
      "day": "2026-12-28",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 6.3,
+     "pui_c": 44,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Boston",
@@ -699,10 +699,10 @@
      "day": "2026-12-28",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 6.5,
+     "pui_c": 41,
+     "run_n": 3,
+     "state": "SUNNY"
     },
     {
      "city": "StLouis",
@@ -819,10 +819,10 @@
      "day": "2026-12-28",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 7.8,
+     "pui_c": 41,
+     "run_n": 1,
+     "state": "CLOUDY"
     }
    ],
    "cohorts": {
@@ -927,7 +927,7 @@
      "scale": "T1-20261009",
      "value": 7.1
     },
-    "judged_at": "2026-12-28T07:05-05:00",
+    "judged_at": "2026-12-28T08:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
