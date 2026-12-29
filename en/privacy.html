@@ -75,7 +75,7 @@ No Chinese, no ICP / registration / company lines anywhere on the overseas site.
               </li>
               <li class="rec rec-p">
                 <div class="rec-h"><h3>Screen Time Data</h3></div>
-                <p>With your explicit permission, we access device usage data through Apple's Screen Time API and DeviceActivity framework to provide usage tracking, app limiting, and shield features. Raw usage data is processed locally on your device and never uploaded. If you enable AI Reminders (premium), aggregated statistics derived from it (e.g., average daily minutes, peak hours, unlock counts) are included in AI generation requests — see Section 5.</p>
+                <p>With your explicit permission, we access device usage data through Apple's Screen Time API and DeviceActivity framework to provide usage tracking, app limiting, and shield features. Raw usage data is processed locally on your device and never uploaded. While AI Reminders are on (they are by default), aggregated statistics derived from it (e.g., average daily minutes, peak hours, unlock counts) are included in AI generation requests — see Section 5.</p>
               </li>
               <li class="rec rec-p">
                 <div class="rec-h"><h3>User Preferences &amp; Progress</h3></div>
@@ -102,7 +102,7 @@ No Chinese, no ICP / registration / company lines anywhere on the overseas site.
                   <li>App unlock events (app group name, unlock method, optional user-stated reason, day/hour)</li>
                   <li>Post-session feeling check-ins (worth it / neutral / regret, with timestamp)</li>
                 </ul>
-                <p>This data stays on your device and is used only for local analysis.</p>
+                <p>These logs stay on your device. While AI Reminders are on, a summary worked out from the quiz answers, reflections and unlock events is sent to an AI provider; Section 5 lists what it contains.</p>
               </li>
               <li class="rec rec-p">
                 <div class="rec-h"><h3>Personality Archetype Data</h3></div>
@@ -135,7 +135,7 @@ No Chinese, no ICP / registration / company lines anywhere on the overseas site.
               </li>
               <li class="rec rec-p">
                 <div class="rec-h"><h3>Reservations on Our Website (Optional)</h3></div>
-                <p>The reservation list is kept on our own server. It holds the email address you left, the time you sent it, the language, the page it came from, your browser information, and your IP address with the end removed. It is used only to send you one letter when Aquora opens for download; once the letter is sent, the list and its backups are deleted together.</p>
+                <p>The reservation list is kept on our own server in mainland China. It holds the email address you left, the time you sent it, the language, the page it came from, your browser information, and your IP address with the end removed. It is used only to send you one letter when Aquora opens for download; once the letter is sent, the list and its backups are deleted together.</p>
               </li>
             </ul>
           </section>
@@ -200,7 +200,7 @@ No Chinese, no ICP / registration / company lines anywhere on the overseas site.
               </li>
               <li class="rec rec-p">
                 <div class="rec-h"><strong>Google Gemini API</strong></div><span class="dash"> — </span>
-                <span class="d">used to generate AI reminder content. <em>AI Reminder generation</em> sends a behavior summary derived from your local usage data — including up to your three most-unlocked group names with unlock counts (plus any groups in active no-unlock challenges), recurring habit-window times, average daily screen time and trend, peak-hour and night/morning usage ratios, your most frequent reflection answer choices, your strongest and weakest quiz categories, your derived personality code, a few scores worked out from your reflection answers (avoidance, habit, self-discipline), the share of emergency unlocks, an awareness level, and how many days in a row you stayed within your limits — so Gemini can write reminders that reference your actual patterns. Under Google's Gemini API terms for paid services, Google logs prompts and responses for a limited period solely to detect and prevent violations of its usage policies, does not use them to improve its products, and may store or cache them transiently in any country where it has facilities. Quiz questions are no longer generated on request: none of your data is sent to any AI provider to make quiz questions. Never transmitted to Google: contacts, message contents, photo library contents, location, or any journal / meditation entries.</span>
+                <span class="d">used to generate AI reminder content. <em>AI Reminder generation</em> sends a behavior summary derived from your local usage data — including up to your three most-unlocked group names with unlock counts (plus any groups in active no-unlock challenges), recurring habit-window times and how often they occur, average daily screen time and trend, peak-hour and night/morning usage ratios, your most frequent reflection answer choices and how often you chose each, your strongest and weakest quiz categories, your derived personality code, a few scores worked out from your reflection answers (avoidance, habit, self-discipline), the share of emergency unlocks, an awareness level, how many days in a row your use stayed at or below your own average, your total unlocks and their daily average, how many reflection questions you answered, the dates the summary covers, which day with Aquora you are on, the day of your no-unlock challenge and how many days in a row you have kept it, your active hours, the current time, how many reminders to write and in which language, and the times already set for some of them — so Gemini can write reminders that reference your actual patterns. Under Google's Gemini API terms for paid services, Google logs prompts and responses for a limited period solely to detect and prevent violations of its usage policies, does not use them to improve its products, and may store or cache them transiently in any country where it has facilities. Quiz questions are no longer generated on request: none of your data is sent to any AI provider to make quiz questions. Never transmitted to Google: contacts, message contents, photo library contents, location, or any journal / meditation entries.</span>
               </li>
               <li class="rec rec-p">
                 <div class="rec-h"><strong>DeepSeek API</strong></div><span class="dash"> — </span>
