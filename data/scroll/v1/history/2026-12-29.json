@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:05:46.297413Z",
+ "generated_at": "2026-12-29T11:02:55.697433Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -500,7 +500,7 @@
      "c_S"
     ],
     "i_band": "neutral",
-    "judged_at": "2026-12-29T18:05+08:00",
+    "judged_at": "2026-12-29T19:02+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -528,304 +528,303 @@
    "city_weather": [
     {
      "city": "NYC",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.2,
-     "pui_c": 47,
-     "run_n": 1,
-     "state": "RAIN"
-    },
-    {
-     "city": "LA",
-     "day": "2026-12-28",
-     "extreme": false,
-     "kind": "",
-     "l_env": 6.0,
-     "maybe": "rain",
-     "pui_c": 43,
+     "l_env": 10.0,
+     "pui_c": 52,
      "run_n": 1,
      "state": "MIXED"
     },
     {
-     "city": "Chicago",
-     "day": "2026-12-28",
+     "city": "LA",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.6,
-     "pui_c": 40,
+     "l_env": 10.0,
+     "pui_c": 48,
+     "run_n": 2,
+     "state": "CLOUDY"
+    },
+    {
+     "city": "Chicago",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 9.8,
+     "pui_c": 48,
      "run_n": 1,
      "state": "CLOUDY"
     },
     {
      "city": "DFW",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.0,
-     "pui_c": 45,
-     "run_n": 4,
-     "state": "SUNNY"
-    },
-    {
-     "city": "Houston",
-     "day": "2026-12-28",
-     "extreme": false,
-     "kind": "",
-     "l_env": 6.3,
-     "pui_c": 41,
-     "run_n": 2,
-     "state": "SUNNY"
-    },
-    {
-     "city": "Atlanta",
-     "day": "2026-12-28",
-     "extreme": false,
-     "kind": "",
-     "l_env": 7.8,
-     "pui_c": 47,
-     "run_n": 1,
-     "state": "SUNNY"
-    },
-    {
-     "city": "WashingtonDC",
-     "day": "2026-12-28",
-     "extreme": true,
-     "kind": "gale",
-     "l_env": 7.2,
-     "pui_c": 47,
-     "run_n": 1,
-     "state": "RAIN"
-    },
-    {
-     "city": "Philadelphia",
-     "day": "2026-12-28",
-     "extreme": true,
-     "kind": "gale",
-     "l_env": 7.2,
-     "pui_c": 47,
-     "run_n": 1,
-     "state": "RAIN"
-    },
-    {
-     "city": "Miami",
-     "day": "2026-12-28",
-     "extreme": false,
-     "kind": "",
-     "l_env": 5.4,
-     "pui_c": 27,
-     "run_n": 1,
-     "state": "SUNNY"
-    },
-    {
-     "city": "Phoenix",
-     "day": "2026-12-28",
-     "extreme": false,
-     "kind": "",
-     "l_env": 6.3,
-     "pui_c": 44,
+     "l_env": 10.0,
+     "pui_c": 53,
      "run_n": 1,
      "state": "CLOUDY"
     },
     {
-     "city": "Boston",
-     "day": "2026-12-28",
-     "extreme": true,
-     "kind": "gale",
-     "l_env": 6.7,
-     "pui_c": 47,
+     "city": "Houston",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 9.8,
+     "pui_c": 48,
      "run_n": 1,
-     "state": "RAIN"
+     "state": "CLOUDY"
+    },
+    {
+     "city": "Atlanta",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 10.0,
+     "pui_c": 53,
+     "run_n": 1,
+     "state": "MIXED"
+    },
+    {
+     "city": "WashingtonDC",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 10.0,
+     "pui_c": 51,
+     "run_n": 1,
+     "state": "MIXED"
+    },
+    {
+     "city": "Philadelphia",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 10.0,
+     "pui_c": 52,
+     "run_n": 1,
+     "state": "MIXED"
+    },
+    {
+     "city": "Miami",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 9.1,
+     "pui_c": 38,
+     "run_n": 1,
+     "state": "MIXED"
+    },
+    {
+     "city": "Phoenix",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
+    },
+    {
+     "city": "Boston",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 9.4,
+     "pui_c": 48,
+     "run_n": 1,
+     "state": "MIXED"
     },
     {
      "city": "SanFrancisco",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.7,
-     "pui_c": 47,
-     "run_n": 1,
-     "state": "RAIN"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "Detroit",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.2,
-     "pui_c": 39,
-     "run_n": 3,
+     "l_env": 10.0,
+     "pui_c": 48,
+     "run_n": 1,
      "state": "CLOUDY"
     },
     {
      "city": "Seattle",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.1,
-     "pui_c": 41,
-     "run_n": 1,
-     "state": "RAIN"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "Minneapolis",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.8,
-     "pui_c": 36,
-     "run_n": 1,
-     "state": "CLOUDY"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "SanDiego",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.2,
-     "pui_c": 36,
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
+    },
+    {
+     "city": "Tampa",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 9.8,
+     "pui_c": 42,
      "run_n": 1,
      "state": "MIXED"
     },
     {
-     "city": "Tampa",
-     "day": "2026-12-28",
-     "extreme": false,
-     "kind": "",
-     "l_env": 6.6,
-     "pui_c": 42,
-     "run_n": 2,
-     "state": "CLOUDY"
-    },
-    {
      "city": "Denver",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.5,
-     "pui_c": 41,
-     "run_n": 3,
-     "state": "SUNNY"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "StLouis",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.6,
-     "pui_c": 42,
-     "run_n": 1,
-     "state": "CLOUDY"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "Orlando",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.0,
-     "pui_c": 41,
-     "run_n": 2,
-     "state": "CLOUDY"
+     "l_env": 10.0,
+     "pui_c": 48,
+     "run_n": 1,
+     "state": "SUNNY"
     },
     {
      "city": "Charlotte",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.8,
-     "pui_c": 47,
+     "l_env": 10.0,
+     "pui_c": 53,
      "run_n": 1,
-     "state": "SUNNY"
+     "state": "MIXED"
     },
     {
      "city": "SanAntonio",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.1,
-     "pui_c": 38,
-     "run_n": 2,
-     "state": "SUNNY"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "Portland",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.9,
-     "pui_c": 43,
-     "run_n": 1,
-     "state": "RAIN"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "Pittsburgh",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.8,
-     "pui_c": 41,
-     "run_n": 2,
+     "l_env": 10.0,
+     "pui_c": 48,
+     "run_n": 3,
      "state": "CLOUDY"
     },
     {
      "city": "Austin",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.0,
-     "pui_c": 41,
-     "run_n": 6,
-     "state": "SUNNY"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "LasVegas",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.7,
-     "pui_c": 47,
-     "run_n": 1,
-     "state": "CLOUDY"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     },
     {
      "city": "Cincinnati",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 5.9,
-     "pui_c": 41,
-     "run_n": 1,
-     "state": "MIXED"
-    },
-    {
-     "city": "KansasCity",
-     "day": "2026-12-28",
-     "extreme": false,
-     "kind": "",
-     "l_env": 6.9,
-     "pui_c": 42,
+     "l_env": 10.0,
+     "pui_c": 53,
      "run_n": 1,
      "state": "CLOUDY"
     },
     {
-     "city": "Columbus",
-     "day": "2026-12-28",
+     "city": "KansasCity",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 6.7,
-     "pui_c": 40,
-     "run_n": 2,
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
+    },
+    {
+     "city": "Columbus",
+     "day": "2026-12-29",
+     "extreme": false,
+     "kind": "",
+     "l_env": 10.0,
+     "pui_c": 49,
+     "run_n": 3,
      "state": "CLOUDY"
     },
     {
      "city": "SaltLakeCity",
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "extreme": false,
      "kind": "",
-     "l_env": 7.8,
-     "pui_c": 41,
-     "run_n": 1,
-     "state": "CLOUDY"
+     "l_env": null,
+     "pui_c": null,
+     "run_n": null,
+     "state": null
     }
    ],
    "cohorts": {
@@ -873,8 +872,7 @@
      "q": "insufficient"
     },
     "i": {
-     "q": "stale",
-     "stale_since": "2026-12-28T06:02-05:00"
+     "q": "fresh"
     },
     "i_live": {
      "q": "fresh"
@@ -886,8 +884,7 @@
      "q": "fresh"
     },
     "r": {
-     "q": "stale",
-     "stale_since": "2026-12-28T06:02-05:00"
+     "q": "fresh"
     },
     "weather_city": {
      "q": "fresh"
@@ -909,33 +906,30 @@
     "valence_sign": null
    },
    "events": [],
-   "holdover": true,
-   "i_band": "neg_low",
+   "holdover": false,
+   "i_band": "neg_high",
    "i_positive_sub": null,
    "intensity": {
-    "engine_value": 5.9027,
-    "level": "strong",
+    "engine_value": 9.1725,
+    "level": "severe",
     "scale": "T1-20261009",
-    "value": 6.4
+    "value": 9.8
    },
-   "judged_at_local": "2026-12-28T06:02-05:00",
+   "judged_at_local": "2026-12-29T06:02-05:00",
    "live": {
     "degraded_legs": [
-     "v_w",
-     "z_dw",
-     "r0",
      "hotlist_absent",
      "za_gcam_weak"
     ],
     "i_band": "neg_high",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 10.0,
+     "engine_value": 9.4804,
      "level": "severe",
      "scale": "T1-20261009",
      "value": 10.0
     },
-    "judged_at": "2026-12-29T05:05-05:00",
+    "judged_at": "2026-12-29T06:02-05:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -947,13 +941,13 @@
    "macro_v_72h": null,
    "macro_v_median_90d": null,
    "mourning_calendar": [],
-   "pui": 44.6301,
+   "pui": 50.332,
    "r_band": "normal",
    "standing_legs": [],
    "sub": {
-    "anx": 0.2523,
-    "bore": 0.2982,
-    "home": 0.6971
+    "anx": 0.4509,
+    "bore": 0.3284,
+    "home": 0.6892
    },
    "u_type": null
   }
