@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:05:57.215219Z",
+ "generated_at": "2026-12-30T14:05:48.043567Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -496,7 +496,7 @@
      "c_S"
     ],
     "i_band": "neutral",
-    "judged_at": "2026-12-30T21:05+08:00",
+    "judged_at": "2026-12-30T22:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -638,10 +638,10 @@
      "day": "2026-12-30",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 9.7,
+     "pui_c": 57,
+     "run_n": 3,
+     "state": "RAIN"
     },
     {
      "city": "Detroit",
@@ -658,10 +658,10 @@
      "day": "2026-12-30",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 8.9,
+     "pui_c": 52,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Minneapolis",
@@ -678,10 +678,10 @@
      "day": "2026-12-30",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 9.4,
+     "pui_c": 57,
+     "run_n": 1,
+     "state": "RAIN"
     },
     {
      "city": "Tampa",
@@ -748,10 +748,10 @@
      "day": "2026-12-30",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 10.0,
+     "pui_c": 57,
+     "run_n": 3,
+     "state": "RAIN"
     },
     {
      "city": "Pittsburgh",
@@ -778,10 +778,10 @@
      "day": "2026-12-30",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 9.7,
+     "pui_c": 49,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Cincinnati",
@@ -926,7 +926,7 @@
      "scale": "T1-20261009",
      "value": 10.0
     },
-    "judged_at": "2026-12-30T08:05-05:00",
+    "judged_at": "2026-12-30T09:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
