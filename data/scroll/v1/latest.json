@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:05:57.260845Z",
+ "generated_at": "2026-12-31T13:05:46.481566Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -496,7 +496,7 @@
    "live": {
     "degraded_legs": [],
     "i_band": "neutral",
-    "judged_at": "2026-12-31T20:05+08:00",
+    "judged_at": "2026-12-31T21:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -614,10 +614,10 @@
      "day": "2026-12-31",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 8.4,
+     "pui_c": 46,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "Boston",
@@ -694,10 +694,10 @@
      "day": "2026-12-31",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 8.6,
+     "pui_c": 43,
+     "run_n": 1,
+     "state": "CLOUDY"
     },
     {
      "city": "StLouis",
@@ -814,10 +814,10 @@
      "day": "2026-12-31",
      "extreme": false,
      "kind": "",
-     "l_env": null,
-     "pui_c": null,
-     "run_n": null,
-     "state": null
+     "l_env": 8.1,
+     "pui_c": 51,
+     "run_n": 1,
+     "state": "RAIN"
     }
    ],
    "cohorts": {
@@ -911,12 +911,12 @@
     "i_band": "neg_high",
     "i_positive_sub": null,
     "intensity": {
-     "engine_value": 7.1314,
+     "engine_value": 7.1242,
      "level": "strong",
      "scale": "T1-20261009",
      "value": 7.7
     },
-    "judged_at": "2026-12-31T07:05-05:00",
+    "judged_at": "2026-12-31T08:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
