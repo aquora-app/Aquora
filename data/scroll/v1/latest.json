@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:05:39.137965Z",
+ "generated_at": "2027-01-02T00:05:46.820309Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -8,8 +8,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.3,
-     "pui_c": 49,
+     "l_env": 6.0,
+     "pui_c": 47,
      "run_n": 2,
      "state": "SUNNY"
     },
@@ -18,8 +18,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 3.8,
-     "pui_c": 54,
+     "l_env": 5.6,
+     "pui_c": 50,
      "run_n": 2,
      "state": "MIXED"
     },
@@ -28,8 +28,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.2,
-     "pui_c": 43,
+     "l_env": 5.2,
+     "pui_c": 45,
      "run_n": 1,
      "state": "MIXED"
     },
@@ -38,8 +38,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.7,
-     "pui_c": 46,
+     "l_env": 5.4,
+     "pui_c": 45,
      "run_n": 2,
      "state": "CLOUDY"
     },
@@ -48,8 +48,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.3,
-     "pui_c": 56,
+     "l_env": 6.2,
+     "pui_c": 53,
      "run_n": 1,
      "state": "MIXED"
     },
@@ -58,8 +58,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.7,
-     "pui_c": 48,
+     "l_env": 6.0,
+     "pui_c": 47,
      "run_n": 2,
      "state": "SUNNY"
     },
@@ -68,8 +68,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.3,
-     "pui_c": 56,
+     "l_env": 5.8,
+     "pui_c": 50,
      "run_n": 1,
      "state": "CLOUDY"
     },
@@ -78,8 +78,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.0,
-     "pui_c": 48,
+     "l_env": 5.8,
+     "pui_c": 43,
      "run_n": 9,
      "state": "SUNNY"
     },
@@ -88,8 +88,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.7,
-     "pui_c": 50,
+     "l_env": 5.8,
+     "pui_c": 44,
      "run_n": 2,
      "state": "SUNNY"
     },
@@ -98,8 +98,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.3,
-     "pui_c": 56,
+     "l_env": 5.5,
+     "pui_c": 46,
      "run_n": 2,
      "state": "MIXED"
     },
@@ -108,8 +108,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.5,
-     "pui_c": 46,
+     "l_env": 6.0,
+     "pui_c": 47,
      "run_n": 2,
      "state": "SUNNY"
     },
@@ -118,8 +118,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.9,
-     "pui_c": 56,
+     "l_env": 5.5,
+     "pui_c": 46,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -128,8 +128,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.5,
-     "pui_c": 45,
+     "l_env": 5.4,
+     "pui_c": 44,
      "run_n": 1,
      "state": "MIXED"
     },
@@ -138,7 +138,7 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 3.8,
+     "l_env": 6.0,
      "pui_c": 45,
      "run_n": 1,
      "state": "SUNNY"
@@ -148,8 +148,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.1,
-     "pui_c": 56,
+     "l_env": 5.3,
+     "pui_c": 53,
      "run_n": 1,
      "state": "MIXED"
     },
@@ -158,8 +158,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.9,
-     "pui_c": 53,
+     "l_env": 5.4,
+     "pui_c": 45,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -168,8 +168,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.0,
-     "pui_c": 54,
+     "l_env": 6.2,
+     "pui_c": 52,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -178,8 +178,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.3,
-     "pui_c": 55,
+     "l_env": 6.2,
+     "pui_c": 52,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -188,8 +188,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.3,
-     "pui_c": 56,
+     "l_env": 6.2,
+     "pui_c": 53,
      "run_n": 1,
      "state": "MIXED"
     },
@@ -198,8 +198,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.2,
-     "pui_c": 55,
+     "l_env": 5.0,
+     "pui_c": 51,
      "run_n": 1,
      "state": "MIXED"
     },
@@ -208,8 +208,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.3,
-     "pui_c": 55,
+     "l_env": 6.1,
+     "pui_c": 51,
      "run_n": 1,
      "state": "CLOUDY"
     },
@@ -218,8 +218,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.2,
-     "pui_c": 53,
+     "l_env": 6.0,
+     "pui_c": 45,
      "run_n": 4,
      "state": "MIXED"
     },
@@ -228,8 +228,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.2,
-     "pui_c": 55,
+     "l_env": 6.2,
+     "pui_c": 52,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -238,8 +238,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.9,
-     "pui_c": 56,
+     "l_env": 6.1,
+     "pui_c": 49,
      "run_n": 2,
      "state": "SUNNY"
     },
@@ -248,8 +248,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 3.6,
-     "pui_c": 52,
+     "l_env": 5.8,
+     "pui_c": 44,
      "run_n": 2,
      "state": "SUNNY"
     },
@@ -258,8 +258,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 3.6,
-     "pui_c": 50,
+     "l_env": 5.8,
+     "pui_c": 44,
      "run_n": 2,
      "state": "SUNNY"
     },
@@ -268,8 +268,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.0,
-     "pui_c": 52,
+     "l_env": 6.0,
+     "pui_c": 48,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -278,7 +278,7 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.0,
+     "l_env": 5.2,
      "pui_c": 53,
      "run_n": 1,
      "state": "MIXED"
@@ -288,8 +288,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.3,
-     "pui_c": 52,
+     "l_env": 6.2,
+     "pui_c": 53,
      "run_n": 2,
      "state": "MIXED"
     },
@@ -298,8 +298,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.2,
-     "pui_c": 41,
+     "l_env": 5.1,
+     "pui_c": 42,
      "run_n": 1,
      "state": "MIXED"
     },
@@ -308,8 +308,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.8,
-     "pui_c": 41,
+     "l_env": 5.8,
+     "pui_c": 43,
      "run_n": 1,
      "state": "CLOUDY"
     },
@@ -318,8 +318,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.8,
-     "pui_c": 41,
+     "l_env": 5.6,
+     "pui_c": 38,
      "run_n": 1,
      "state": "CLOUDY"
     },
@@ -328,8 +328,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.1,
-     "pui_c": 53,
+     "l_env": 4.6,
+     "pui_c": 52,
      "run_n": 6,
      "state": "CLOUDY"
     },
@@ -338,8 +338,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.0,
-     "pui_c": 47,
+     "l_env": 5.8,
+     "pui_c": 43,
      "run_n": 3,
      "state": "MIXED"
     },
@@ -348,8 +348,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.0,
-     "pui_c": 48,
+     "l_env": 6.0,
+     "pui_c": 46,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -358,8 +358,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 5.2,
-     "pui_c": 53,
+     "l_env": 6.0,
+     "pui_c": 47,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -368,8 +368,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.7,
-     "pui_c": 50,
+     "l_env": 6.0,
+     "pui_c": 47,
      "run_n": 1,
      "state": "SUNNY"
     },
@@ -378,8 +378,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 3.7,
-     "pui_c": 48,
+     "l_env": 4.7,
+     "pui_c": 46,
      "run_n": 1,
      "state": "MIXED"
     },
@@ -388,8 +388,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 4.7,
-     "pui_c": 50,
+     "l_env": 6.0,
+     "pui_c": 48,
      "run_n": 2,
      "state": "SUNNY"
     },
@@ -398,8 +398,8 @@
      "day": "2027-01-02",
      "extreme": false,
      "kind": "",
-     "l_env": 3.2,
-     "pui_c": 53,
+     "l_env": 4.4,
+     "pui_c": 45,
      "run_n": 1,
      "state": "CLOUDY"
     }
@@ -449,8 +449,7 @@
      "q": "degraded"
     },
     "i": {
-     "q": "stale",
-     "stale_since": "2027-01-01T08:05+08:00"
+     "q": "fresh"
     },
     "i_live": {
      "q": "fresh"
@@ -462,8 +461,7 @@
      "q": "fresh"
     },
     "r": {
-     "q": "stale",
-     "stale_since": "2027-01-01T08:05+08:00"
+     "q": "fresh"
     },
     "weather_city": {
      "q": "fresh"
@@ -489,20 +487,20 @@
      "peak": "2027-01-01"
     }
    ],
-   "holdover": true,
-   "i_band": "neutral",
-   "i_positive_sub": null,
+   "holdover": false,
+   "i_band": "positive",
+   "i_positive_sub": "serene",
    "intensity": {
-    "engine_value": 4.4056,
-    "level": "mid",
+    "engine_value": 5.2721,
+    "level": "strong",
     "scale": "T1-20261009",
-    "value": 5.1
+    "value": 6.0
    },
-   "judged_at_local": "2027-01-01T08:05+08:00",
+   "judged_at_local": "2027-01-02T08:05+08:00",
    "live": {
     "degraded_legs": [],
-    "i_band": "neutral",
-    "judged_at": "2027-01-02T07:05+08:00",
+    "i_band": "positive",
+    "judged_at": "2027-01-02T08:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -514,12 +512,12 @@
    "macro_v_72h": null,
    "macro_v_median_90d": null,
    "mourning_calendar": [],
-   "pui": 50.3229,
+   "pui": 48.5547,
    "r_band": "good",
    "sub": {
-    "anx": 0.4742,
-    "bore": 0.1729,
-    "home": 0.8104
+    "anx": 0.2991,
+    "bore": 0.2348,
+    "home": 0.8215
    },
    "u_type": null
   },
@@ -925,12 +923,12 @@
     "i_band": "positive",
     "i_positive_sub": "serene",
     "intensity": {
-     "engine_value": 5.9159,
+     "engine_value": 5.5524,
      "level": "strong",
      "scale": "T1-20261009",
-     "value": 6.4
+     "value": 6.0
     },
-    "judged_at": "2027-01-01T18:05-05:00",
+    "judged_at": "2027-01-01T19:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
