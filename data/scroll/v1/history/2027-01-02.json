@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:02:40.482936Z",
+ "generated_at": "2027-01-02T02:05:48.815637Z",
  "markets": {
   "cn": {
    "city_weather": [
@@ -500,7 +500,7 @@
    "live": {
     "degraded_legs": [],
     "i_band": "positive",
-    "judged_at": "2027-01-02T10:02+08:00",
+    "judged_at": "2027-01-02T10:05+08:00",
     "macro_a": null,
     "macro_v": null
    },
@@ -928,7 +928,7 @@
      "scale": "T1-20261009",
      "value": 5.6
     },
-    "judged_at": "2027-01-01T21:02-05:00",
+    "judged_at": "2027-01-01T21:05-05:00",
     "macro_a": null,
     "macro_v": null
    },
